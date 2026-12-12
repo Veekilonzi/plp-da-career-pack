@@ -4,7 +4,7 @@
 
 - **Interviewer:** Irene Nzigho
 - **Date:** 12 December 2026
-- **Duration:** To be confirmed
+- **Duration:** 35 Minutes
 - **Interview type:** Junior Data Analyst Mock Interview
 
 ## 2. What Went Well?
